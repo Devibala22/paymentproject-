@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "826466679978",
+    "firebase_url": "https://paymentproject-56adc-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "paymentproject-56adc",
+    "storage_bucket": "paymentproject-56adc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826466679978:android:55615632a61c2f16a224d3",
+        "android_client_info": {
+          "package_name": "com.example.paymentproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVgtCAT8Q_00tNCMCWzEYMBUnH-r28eKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
